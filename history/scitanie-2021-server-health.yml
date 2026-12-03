@@ -1,7 +1,7 @@
 url: https://gis.scitanie.sk/server/rest/info/healthcheck?f=pjson
 status: up
 code: 200
-responseTime: 473
-lastUpdated: 2026-12-02T17:58:40.602Z
+responseTime: 781
+lastUpdated: 2026-12-03T21:57:34.546Z
 startTime: 2025-09-17T13:24:15.691Z
 generator: Upptime <https://github.com/upptime/upptime>
