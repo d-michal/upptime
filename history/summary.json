@@ -12,7 +12,7 @@
     "uptimeYear": "95.28%",
     "time": 810,
     "timeDay": 583,
-    "timeWeek": 871,
+    "timeWeek": 839,
     "timeMonth": 802,
     "timeYear": 806,
     "dailyMinutesDown": {
@@ -69,7 +69,7 @@
     "uptimeYear": "99.32%",
     "time": 432,
     "timeDay": 492,
-    "timeWeek": 586,
+    "timeWeek": 571,
     "timeMonth": 593,
     "timeYear": 499,
     "dailyMinutesDown": {
@@ -113,7 +113,7 @@
     "uptimeYear": "99.32%",
     "time": 2897,
     "timeDay": 2774,
-    "timeWeek": 3908,
+    "timeWeek": 3780,
     "timeMonth": 3595,
     "timeYear": 3003,
     "dailyMinutesDown": {
@@ -150,15 +150,15 @@
     "url": "https://censusup.statistics.sk/portal/home/",
     "icon": "https://icons.duckduckgo.com/ip3/censusup.statistics.sk.ico",
     "slug": "uzemna-priprava-scitanie-2021",
-    "status": "up",
+    "status": "down",
     "uptime": "98.30%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.89%",
     "time": 897,
     "timeDay": 594,
-    "timeWeek": 866,
+    "timeWeek": 835,
     "timeMonth": 794,
     "timeYear": 796,
     "dailyMinutesDown": {
@@ -192,7 +192,8 @@
       "2026-07-02": 108,
       "2026-07-15": 202,
       "2026-07-25": 40,
-      "2026-09-12": 16
+      "2026-09-12": 16,
+      "2026-12-22": 0
     }
   },
   {
@@ -201,14 +202,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/ismcs.cdb.sk.ico",
     "slug": "mapy-cdb",
     "status": "up",
-    "uptime": "97.91%",
+    "uptime": "97.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.37%",
     "time": 1016,
     "timeDay": 496,
-    "timeWeek": 748,
+    "timeWeek": 725,
     "timeMonth": 756,
     "timeYear": 1025,
     "dailyMinutesDown": {
@@ -281,7 +282,7 @@
     "uptimeYear": "99.72%",
     "time": 1799,
     "timeDay": 1772,
-    "timeWeek": 1902,
+    "timeWeek": 1877,
     "timeMonth": 2120,
     "timeYear": 1939,
     "dailyMinutesDown": {
@@ -321,7 +322,7 @@
     "uptimeYear": "99.73%",
     "time": 605,
     "timeDay": 619,
-    "timeWeek": 612,
+    "timeWeek": 614,
     "timeMonth": 991,
     "timeYear": 719,
     "dailyMinutesDown": {
@@ -354,14 +355,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/gis.nlcsk.org.ico",
     "slug": "portal-nlcsk",
     "status": "up",
-    "uptime": "96.36%",
+    "uptime": "96.37%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "95.44%",
     "time": 1006,
     "timeDay": 687,
-    "timeWeek": 883,
+    "timeWeek": 868,
     "timeMonth": 887,
     "timeYear": 1011,
     "dailyMinutesDown": {
